@@ -10,8 +10,8 @@
 - Total amount **1036680000.0**
 
 ## First of all
-- [How to build SushiCoin?]() (Write In Progress)
-- [What's these executable binaries?]() (Write In Progress)
+- [What is SushiCoin?](https://github.com/tbrand/SushiCoin/wiki/What-is-SushiCoin%3F)
+- [How to build SushiCoin?](https://github.com/tbrand/SushiCoin/wiki/How-to-build-SushiCoin%3F)
 
 ## Next, what do you want to do with SushiCoin?
 - [I want to get SushiCoin by mining!]() (Write In Progress)
