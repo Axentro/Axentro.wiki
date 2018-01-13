@@ -1,0 +1,1 @@
+SushiCoin is an awesome blockchain implementation.
