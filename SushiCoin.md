@@ -1,8 +1,8 @@
-<h1 align="center">
+<p align="center">
   <img src="https://raw.githubusercontent.com/tbrand/SushiCoin/master/imgs/sushicoin.png" width="200" height="200" />
-</h1>
+</p1>
 
-An awesome developable blockchain implementation.
+<p align="center">🍣 <i>An awesome developable blockchain implementation.</i> 🍣</p>
 
 ## Specs
 - Scrypt **PoW**
@@ -17,3 +17,9 @@ An awesome developable blockchain implementation.
 - [I want to get SushiCoin by mining!]() (Write In Progress)
 - [I want to write some apps with SushiCoin's API!]() (Write In Progress)
 - [I want to run a SushiCoin's node]() (Write In Progress)
+
+## Nodes
+- 54.199.249.171:3000 (Testnet)
+
+## Licenses
+- Icons made by [Freepik](http://www.freepik.com) from [www.flaticon.com](https://www.flaticon.com/) is licensed by [CC 3.0 BY](http://creativecommons.org/licenses/by/3.0/)
