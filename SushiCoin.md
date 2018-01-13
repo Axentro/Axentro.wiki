@@ -1,5 +1,3 @@
-# SushiCoin
-
 <h1 align="center">
   <img src="https://raw.githubusercontent.com/tbrand/SushiCoin/master/imgs/sushicoin.png" width="200" height="200" />
 </h1>
