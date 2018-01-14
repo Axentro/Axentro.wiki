@@ -21,6 +21,6 @@ Please check [here](https://crystal-lang.org/docs/installation/) to install Crys
 ## What's these binaries?
 
 Now you can see 3 binaries at `./bin` direcory
-- `./bin/sushi` Blockchain client. (Confirming amount, send coins and so on.)
+- `./bin/sushi` Blockchain client. (Confirming amount, sending coins and so on.)
 - `./bin/sushid` SushiCoin's node. (It also has a mining pool feature)
 - `./bin/sushim` Miner process.
