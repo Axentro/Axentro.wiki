@@ -1,9 +1,9 @@
 This page shows how to build SushiCoin to create executable binaries.
 
 ## Support OS
-❌ Windows
-✔️ MacOS
-✔️ Linux
+- ❌ Windows
+- ✔️ MacOS
+- ✔️ Linux
 
 Anyway, we have a plan to develop a web site to be able to do everything in SushiCoin.
 
