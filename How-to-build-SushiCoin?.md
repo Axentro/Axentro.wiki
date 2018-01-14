@@ -1,5 +1,12 @@
 This page shows how to build SushiCoin to create executable binaries.
 
+## Support OS
+❌ Windows
+✔️ MacOS
+✔️ Linux
+
+Anyway, we have a plan to develop a web site to be able to do everything in SushiCoin.
+
 ## Who don't have a Crystal language environment
 Please check [here](https://crystal-lang.org/docs/installation/) to install Crystal language.
 
