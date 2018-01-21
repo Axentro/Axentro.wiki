@@ -4,8 +4,10 @@ This page shows how to build SushiCoin to create executable binaries.
 - ❌ Windows
 - ✔️ MacOS
 - ✔️ Linux
+- ❌ Android
+- ❌ iOS
 
-Anyway, we have a plan to develop a web site to be able to do everything in SushiCoin.
+Anyway, we have a plan to develop a web service where you can create wallets, get some data and start mining.
 
 ## Who don't have a Crystal language environment
 Please check [here](https://crystal-lang.org/docs/installation/) to install Crystal language.
@@ -28,6 +30,6 @@ Please check [here](https://crystal-lang.org/docs/installation/) to install Crys
 ## What's these binaries?
 
 Now you can see 3 binaries at `./bin` direcory
-- `./bin/sushi` Blockchain client. (Confirming amount, sending coins and so on.)
+- `./bin/sushi` Blockchain client. (Confirming remaining amount, sending coins and so on.)
 - `./bin/sushid` SushiCoin's node. (It also has a mining pool feature)
 - `./bin/sushim` Miner process.
