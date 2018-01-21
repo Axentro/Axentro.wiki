@@ -5,7 +5,7 @@
 <p align="center">🍣 <i>An awesome developable blockchain implementation.</i> 🍣</p>
 
 ## Specs
-- Scrypt **PoW**
+- Scrypt **PoW** (Scrypt-N algorithm)
 - Ticker **SUSHI**
 - Total amount **1036680000.0**
 
