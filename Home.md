@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tbrand/SushiCoin/master/imgs/sushicoin.png" width="200" height="200" />
+  <img src="https://raw.githubusercontent.com/tbrand/SushiCoin/master/imgs/sushicoin.png" width="100" height="100" />
 </p1>
 
 <p align="center">🍣 <i>An awesome developable blockchain implementation.</i> 🍣</p>
