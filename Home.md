@@ -9,6 +9,9 @@
 - Ticker **SUSHI**
 - Total amount **1036680000.0**
 
+## Community
+- [Slack](https://goo.gl/64aVeY)
+
 ## First of all
 - [What is SushiCoin?](https://github.com/tbrand/SushiCoin/wiki/What-is-SushiCoin%3F)
 - [How to build SushiCoin?](https://github.com/tbrand/SushiCoin/wiki/How-to-build-SushiCoin%3F)
