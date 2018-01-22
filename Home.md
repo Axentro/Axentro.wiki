@@ -22,7 +22,7 @@
 - [I want to run a SushiCoin's node]() (Write In Progress)
 
 ## Nodes
-- 54.199.249.171:3000 (Testnet)
+- http://54.199.249.171:3000 (**testnet**)
 
 ## Licenses
 - Icons made by [Freepik](http://www.freepik.com) from [www.flaticon.com](https://www.flaticon.com/) is licensed by [CC 3.0 BY](http://creativecommons.org/licenses/by/3.0/)
