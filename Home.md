@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tbrand/SushiCoin/master/imgs/sushicoin.png" width="100" height="100" />
+  <img src="https://raw.githubusercontent.com/tbrand/SushiCoin/master/imgs/sushicoin.png" width="150" height="150" />
 </p1>
 
 <p align="center">🍣 <i>An awesome developable blockchain implementation.</i> 🍣</p>
 
 ## Specs
-- Scrypt **PoW** (Scrypt-N algorithm)
-- Ticker **SUSHI**
-- Total amount **1036680000.0**
+- **PoW** (Scrypt-N algorithm)
+- Ticker: **SUSHI**
+- Total amount: **1036680000.0**
 
 ## Community
 - [Slack](https://goo.gl/64aVeY)
@@ -23,6 +23,10 @@
 
 ## Nodes
 - http://54.199.249.171:3000 (**testnet**)
+
+## Contributors
+- [@taichiro_dev](https://twitter.com/taichiro_dev)
+- [@watzon](https://twitter.com/_watzon)
 
 ## Licenses
 - Icons made by [Freepik](http://www.freepik.com) from [www.flaticon.com](https://www.flaticon.com/) is licensed by [CC 3.0 BY](http://creativecommons.org/licenses/by/3.0/)
