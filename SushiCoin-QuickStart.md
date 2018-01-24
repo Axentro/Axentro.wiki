@@ -61,7 +61,7 @@ Lets create our first wallet on the testnet.
 
 The `-w` flag is used to specify the file location of the new wallet you want to create. In this instance it's going to be created in the bin directory for convenience - but you can specify any location to generate it.
 
-The `--testnet` flat is used to indicate that we want to create this wallet for use on the testnet. If we left this off - our wallet would be created for the mainnet.
+The `--testnet` flag is used to indicate that we want to create this wallet for use on the testnet. If we left this off - our wallet would be created for the mainnet.
 
 So now we have a wallet we can do a couple of things with it:
 
