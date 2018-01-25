@@ -1,10 +1,10 @@
 This quickstart covers the following things:
 
-* Building and running the code
-* Creating a wallet
-* Running a local private node on the testnet
-* Mining on the testnet
-* Sending coins
+* [Building and running the code](#building-and-running-the-code)
+* [Creating a wallet](#creating-a-wallet)
+* [Running a local private node on the testnet](#running-a-local-private-node-on-the-testnet)
+* [Mining on the testnet](#mining-on-the-testnet)
+* [Sending coins](#sending-coins)
 
 ## Building and running the code
 
