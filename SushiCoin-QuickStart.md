@@ -8,7 +8,7 @@ This quickstart covers the following things:
 
 ### Building and running the code
 
-Follow the instructions here: [How to build SushiCoin](https://github.com/tbrand/SushiCoin/wiki/How-to-build-SushiCoin)
+Follow the instructions here: [How to build SushiCoin?](https://github.com/tbrand/SushiCoin/wiki/How-to-build-SushiCoin%3F)
 
 ### Creating a wallet
 
