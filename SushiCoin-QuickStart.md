@@ -6,11 +6,11 @@ This quickstart covers the following things:
 * Mining on the testnet
 * Sending coins
 
-### Building and running the code
+## Building and running the code
 
 Follow the instructions here: [How to build SushiCoin?](https://github.com/tbrand/SushiCoin/wiki/How-to-build-SushiCoin%3F)
 
-### Creating a wallet
+## Creating a wallet
 
 Lets create our first wallet on the testnet.
 
@@ -28,7 +28,7 @@ So now we have a wallet we can do a couple of things with it:
 * verify it's a valid wallet
 * check the amount of coins we have in the wallet
 
-##### Verify the wallet
+### Verify the wallet
 
 ```bash
 > ./sushi verify -w testnet-wallet-1.json
@@ -41,7 +41,7 @@ testnet-wallet-1.json is perfect!
 Network (T0): testnet
 ```
 
-##### Check the balance
+### Check the balance
 
 ```bash
 > ./sushi amount -w testnet-wallet-1.json -n http://54.199.249.171:3000
@@ -63,7 +63,10 @@ This is checking the actual amount of coins that have been confirmed (successful
 
 The `-u` flag indicates we want to see the unconfirmed amount of coins (coins that have been mined locally for example but have not yet been processed on the testnet)
 
-### Running a local private node on the testnet
+## Running a local private node on the testnet
+
+* ) **Note that you don't have to create your node if you just want to do mining.**
+* ) **You can connect your mining process to a public node directly.**
 
 Now we are going to start up a local node that we can use for mining and that will connect to the testnet
 
@@ -75,7 +78,7 @@ The `-n` flag is to specify the connecting node e.g. the public testnet address.
 
 When the local node starts it syncs with the connecting node (testnet) and brings down the latest blockchain.
 
-### Mining on the testnet
+## Mining on the testnet
 
 Now it's time to do some mining.
 
@@ -101,7 +104,7 @@ Depending on when you look if you look at the confirmed coins - you might see it
 
 (notice we didn't use the `-u` here because we want to see the confirmed amounts)
 
-### Sending coins
+## Sending coins
 
 Ok so now we have some coins - what can we do with them. Well we could send them to someone else!
 
@@ -146,9 +149,3 @@ We can see the fees here:
 ```
 
 Currently its 0.1 of a coin per send transaction
-
-
-
-
-
-
