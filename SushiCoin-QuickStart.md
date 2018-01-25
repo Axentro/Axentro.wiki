@@ -1,5 +1,3 @@
-## SushiCoin QuickStart
-
 This quickstart covers the following things:
 
 * Building and running the code
