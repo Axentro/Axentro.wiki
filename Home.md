@@ -5,12 +5,10 @@
 <p align="center">🍣 <i>An awesome developable blockchain implementation.</i> 🍣</p>
 
 ## Specs
-- **PoW** (Scrypt-N algorithm)
+- Consensus **PoW**
+- Algorithm **Scrypt-N**
 - Ticker: **SUSHI**
 - Total amount: **1036680000.0**
-
-## Community
-- [Slack](https://goo.gl/64aVeY)
 
 ## First of all
 - [What is SushiCoin?](https://github.com/tbrand/SushiCoin/wiki/What-is-SushiCoin%3F)
