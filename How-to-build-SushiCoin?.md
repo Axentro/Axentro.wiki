@@ -7,16 +7,16 @@ This page shows how to build SushiCoin to create executable binaries.
 - ❌ Android
 - ❌ iOS
 
-Anyway, we have a plan to develop a web service where you can create wallets, get some data and start mining.
+Anyway, we have a plan to develop a web service where you can create wallets, get some data and start mining. If you are on Windows there will be a docker container coming soon - as Crystal only supports MacOS and Linux at the moment (but will support Windows in the future)
 
-## Who don't have a Crystal language environment
-Please check [here](https://crystal-lang.org/docs/installation/) to install Crystal language.
+## Install the Crystal language environment
+Please check [here](https://crystal-lang.org/docs/installation/) to install the Crystal language.
 
 ## How to build SushiCoin?
 
 **Just 2 steps!**
 
-1. Cloning this repository
+1. Clone the SushiCoin repository
 ```bash
 > git clone https://github.com/tbrand/SushiCoin.git
 > cd SushiCoin
@@ -27,9 +27,21 @@ Please check [here](https://crystal-lang.org/docs/installation/) to install Crys
 > shards build
 ```
 
-## What's these binaries?
+## What are these binaries?
 
-Now you can see 3 binaries at `./bin` direcory
-- `./bin/sushi` Blockchain client. (Confirming remaining amount, sending coins and so on.)
-- `./bin/sushid` SushiCoin's node. (It also has a mining pool feature)
+Now you will see 3 binaries in the `./bin` directory
+- `./bin/sushi` Blockchain client
+- `./bin/sushid` Blockchain node. (It also has a mining pool feature)
 - `./bin/sushim` Miner process.
+
+##### sushi - Blockchain client
+
+This is a command line program that gives you the ability to interact with the blockchain and create and verify wallets, send coins and view the blockchain and transactions.
+
+##### sushid - Blockchain node
+
+This is a command line program that starts a blockchain node which communicates with the target network e.g. the testnet. Your sushi blockchain client can interact with a local node.
+
+##### sushim - Miner
+
+This is a command line program that allows you to mine sushi coins and receive a mining reward into your wallet. The miner can interact with a local blockchain node.
