@@ -1,7 +1,6 @@
 This quickstart covers the following things:
 
 * Building and running the code
-* Overview of binaries
 * Creating a wallet
 * Running a local private node on the testnet
 * Mining on the testnet
