@@ -1,0 +1,1 @@
+There are some Docker images available for SushiCoin - you can find all the information and instructions [here](https://github.com/SushiCoinHQ/SushiDocker/blob/master/README.md)
