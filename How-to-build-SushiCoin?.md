@@ -7,7 +7,7 @@ This page shows how to build SushiCoin to create executable binaries.
 - ❌ Android
 - ❌ iOS
 
-Anyway, we have a plan to develop a web service where you can create wallets, get some data and start mining. If you are on the Windows operating system Crystal only supports MacOS and Linux at the moment (but will support Windows in the future). In the meantime you can use our Docker image - [sushi docker instructions are here](https://github.com/SushiCoinHQ/SushiDocker/blob/master/README.md)
+Anyway, we have a plan to develop a web service where you can create wallets, get some data and start mining. If you are on the Windows operating system, it's but news that Crystal only supports MacOS and Linux at the moment (but will support Windows in the future). In the meantime you can use our Docker image - [sushi docker instructions are here](https://github.com/SushiCoinHQ/SushiDocker/blob/master/README.md)
 
 ## Install the Crystal language environment
 Please check [here](https://crystal-lang.org/docs/installation/) to install the Crystal language.
