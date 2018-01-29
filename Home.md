@@ -8,7 +8,7 @@
 - Consensus **PoW**
 - Algorithm **Scrypt-N**
 - Ticker: **SUSHI**
-- Total amount: **1036680000.0**
+- Total amount: **1036680000**
 
 ## First of all
 - [What is SushiCoin?](https://github.com/tbrand/SushiCoin/wiki/What-is-SushiCoin%3F)
