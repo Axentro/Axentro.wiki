@@ -25,8 +25,8 @@ The `--testnet` flag is used to indicate that we want to create this wallet for 
 
 So now we have a wallet we can do a couple of things with it:
 
-* verify it's a valid wallet
-* check the amount of coins we have in the wallet
+* [verify it's a valid wallet](#verify-the-wallet)
+* [check the amount of coins we have in the wallet](#check-the-balance)
 
 ### Verify the wallet
 
