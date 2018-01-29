@@ -24,7 +24,7 @@
 - http://54.199.249.171:3000 (**testnet**)
 
 ## Contributors
-- [@taichiro_dev](https://github.com/tbrand) Taichiro Suzuki - creator, maintainer
+- [@tbrand](https://github.com/tbrand) Taichiro Suzuki - creator, maintainer
 - [@watzon](https://github.com/watzon)
 - [@kingsleyh](https://github.com/kingsleyh)
 
