@@ -148,4 +148,4 @@ We can see the fees here:
 > ./sushi fees
 ```
 
-Currently its 0.1 of a coin per send transaction
+Currently its 1 of a coin per send transaction
