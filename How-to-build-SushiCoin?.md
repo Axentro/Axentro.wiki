@@ -30,18 +30,21 @@ Please check [here](https://crystal-lang.org/docs/installation/) to install the 
 ## What are these binaries?
 
 Now you can see 3 binaries in the `./bin` directory
-- `./bin/sushi` Blockchain client
-- `./bin/sushid` Blockchain node. (It also has a mining pool feature)
-- `./bin/sushim` Miner process.
+- `./bin/sushi` SushiCoin's command line client.
+- `./bin/sushid` SushiCoin's node. (It also has a mining pool feature)
+- `./bin/sushim` SushiCoin's miner.
 
-##### sushi - Blockchain client
+##### sushi - SushiCoins's command line client
 
-This is a command line program that gives you the ability to interact with the blockchain and create and verify wallets, send coins and view the blockchain and transactions.
+This is a command line executable that gives you the ability to interact with the SushiCoin's node.
+For example, create and verify wallets, send coins and view the blockchain and transactions.
 
-##### sushid - Blockchain node
+##### sushid - SushiCoin's node
 
-This is a command line program that starts a blockchain node which communicates with the target network e.g. the testnet. Your sushi blockchain client can interact with a local node.
+This is a command line executable that starts a SushiCoin's node.
+Your SushiCoin's client (`sushi`) can interact with the local node.
+Note that `sushid` is not a deamon, it's a process.
 
-##### sushim - Miner
+##### sushim - SushiCoin's miner
 
-This is a command line program that allows you to mine sushi coins and receive a mining reward into your wallet. The miner can interact with a local blockchain node.
+This is a command line executable that allows you to mine SushiCoin.
