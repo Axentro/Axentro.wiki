@@ -29,7 +29,7 @@ Please check [here](https://crystal-lang.org/docs/installation/) to install the 
 
 ## What are these binaries?
 
-Now you will see 3 binaries in the `./bin` directory
+Now you can see 3 binaries in the `./bin` directory
 - `./bin/sushi` Blockchain client
 - `./bin/sushid` Blockchain node. (It also has a mining pool feature)
 - `./bin/sushim` Miner process.
