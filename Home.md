@@ -21,7 +21,7 @@
 - [I want to build an app with SushiCoin!](https://github.com/tbrand/SushiCoin/wiki/SushiCoin's-API)
 
 ## Nodes
-- http://54.199.249.171:3000 (**testnet**)
+- http://testnet.sushicoin.io:3000 (**testnet**)
 
 ## Contributors
 - [@tbrand](https://github.com/tbrand) Taichiro Suzuki - creator, maintainer

@@ -44,7 +44,7 @@ Network (T0): testnet
 ### Check the balance
 
 ```bash
-> ./sushi amount -w testnet-wallet-1.json -n http://54.199.249.171:3000
+> ./sushi amount -w testnet-wallet-1.json -n http://testnet.sushicoin.io:3000
 ```
 
 Here we are checking the balance against the testnet - but in the next section we will start up a private local node and use that.
@@ -52,13 +52,13 @@ Here we are checking the balance against the testnet - but in the next section w
 There are 2 ways to check the balance. 
 
 ```bash
-> ./sushi amount -w testnet-wallet-1.json -n http://54.199.249.171:3000 
+> ./sushi amount -w testnet-wallet-1.json -n http://testnet.sushicoin.io:3000 
 ```
 
 This is checking the actual amount of coins that have been confirmed (successfully processed on the testnet)
 
 ```bash
-> ./sushi amount -u -w testnet-wallet-1.json -n http://54.199.249.171:3000
+> ./sushi amount -u -w testnet-wallet-1.json -n http://testnet.sushicoin.io:3000
 ```
 
 The `-u` flag indicates we want to see the unconfirmed amount of coins (coins that have been mined locally for example but have not yet been processed on the testnet)
@@ -71,7 +71,7 @@ The `-u` flag indicates we want to see the unconfirmed amount of coins (coins th
 Now we are going to start up a local node that we can use for mining and that will connect to the testnet
 
 ```bash
-> ./sushid -w testnet-wallet-1.json --testnet -n http://54.199.249.171:3000 --private
+> ./sushid -w testnet-wallet-1.json --testnet -n http://testnet.sushicoin.io:3000 --private
 ```
 
 The `-n` flag is to specify the connecting node e.g. the public testnet address. The `--private` flag means we start a private local node - e.g. not available to others on the internet.
