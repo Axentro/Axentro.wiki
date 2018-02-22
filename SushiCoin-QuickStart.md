@@ -16,7 +16,7 @@ Lets create our first wallet on the testnet.
 
 ```bash
 > cd SushiCoin/bin
-> ./sushi create -w testnet-wallet-1.json --testnet
+> ./sushi transaction create -w testnet-wallet-1.json --testnet
 ```
 
 The `-w` flag is used to specify the file location of the new wallet you want to create. In this instance it's going to be created in the bin directory for convenience - but you can specify any location to generate it.
@@ -31,7 +31,7 @@ So now we have a wallet we can do a couple of things with it:
 ### Verify the wallet
 
 ```bash
-> ./sushi verify -w testnet-wallet-1.json
+> ./sushi wallet verify -w testnet-wallet-1.json
 ```
 
 and we should see
@@ -44,7 +44,7 @@ Network (T0): testnet
 ### Check the balance
 
 ```bash
-> ./sushi amount -w testnet-wallet-1.json -n http://testnet.sushicoin.io:3000
+> ./sushi wallet amount -w testnet-wallet-1.json -n http://testnet.sushicoin.io:3000
 ```
 
 Here we are checking the balance against the testnet - but in the next section we will start up a private local node and use that.
@@ -52,13 +52,13 @@ Here we are checking the balance against the testnet - but in the next section w
 There are 2 ways to check the balance. 
 
 ```bash
-> ./sushi amount -w testnet-wallet-1.json -n http://testnet.sushicoin.io:3000 
+> ./sushi wallet amount -w testnet-wallet-1.json -n http://testnet.sushicoin.io:3000 
 ```
 
 This is checking the actual amount of coins that have been confirmed (successfully processed on the testnet)
 
 ```bash
-> ./sushi amount -u -w testnet-wallet-1.json -n http://testnet.sushicoin.io:3000
+> ./sushi wallet amount -u -w testnet-wallet-1.json -n http://testnet.sushicoin.io:3000
 ```
 
 The `-u` flag indicates we want to see the unconfirmed amount of coins (coins that have been mined locally for example but have not yet been processed on the testnet)
@@ -91,7 +91,7 @@ This is going to startup a miner that connects to our local node with 2 threads.
 Leave the miner running for about 10-15 minutes and then lets have a look in our wallet.
 
 ```bash
-> ./sushi amount -u -w testnet-wallet-1.json -n http://127.0.0.1:3000
+> ./sushi wallet amount -u -w testnet-wallet-1.json -n http://127.0.0.1:3000
 ```
 
 If we look at the unconfirmed coins you will see you will have something like 10000.00. (`-u` is to see unconfirmed amounts)
@@ -99,7 +99,7 @@ If we look at the unconfirmed coins you will see you will have something like 10
 Depending on when you look if you look at the confirmed coins - you might see it still says 0.0 - but after mining for a while the transactions will be processed and the blocks added to the testnet and then you will see the balance start to increase on the confirmed amounts.
 
 ```bash
-> ./sushi amount -w testnet-wallet-1.json -n http://127.0.0.1:3000
+> ./sushi wallet amount -w testnet-wallet-1.json -n http://127.0.0.1:3000
 ```
 
 (notice we didn't use the `-u` here because we want to see the confirmed amounts)
@@ -111,7 +111,7 @@ Ok so now we have some coins - what can we do with them. Well we could send them
 create a second wallet:
 
 ```bash
-> ./sushi create -w testnet-wallet-2.json --testnet
+> ./sushi transaction create -w testnet-wallet-2.json --testnet
 > cat testnet-wallet-2.json
 ```
 
@@ -131,13 +131,13 @@ Now when you check the first wallet's unconfirmed amount you will see it is 2 co
 Have a look at the unconfirmed coins for wallet1:
 
 ```bash
-> ./sushi amount -u -w testnet-wallet-1.json -n http://127.0.0.1:3000
+> ./sushi wallet amount -u -w testnet-wallet-1.json -n http://127.0.0.1:3000
 ```
 
 Now have a look at the unconfirmed coins for wallet2:
 
 ```bash
-> ./sushi amount -u -w testnet-wallet-2.json -n http://127.0.0.1:3000
+> ./sushi wallet amount -u -w testnet-wallet-2.json -n http://127.0.0.1:3000
 ```
 
 You will see wallet2 now has 2 coins in it. After a while these balances will be updated on the testnet and you can check them again without the `-u` to see they have been confirmed.
@@ -145,7 +145,7 @@ You will see wallet2 now has 2 coins in it. After a while these balances will be
 We can see the fees here:
 
 ```bash
-> ./sushi fees
+> ./sushi wallet fees
 ```
 
 Currently its 1 of a coin per send transaction
