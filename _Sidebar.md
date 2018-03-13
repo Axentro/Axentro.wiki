@@ -1,2 +1,2 @@
 If you have a question
-- [Joining our Slack](https://goo.gl/64aVeY)
+- [Joining our Slack](https://goo.gl/MnBKcy)
