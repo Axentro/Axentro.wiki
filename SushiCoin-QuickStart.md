@@ -16,17 +16,20 @@ Lets create our first wallet on the testnet.
 
 ```bash
 > cd SushiCoin/bin
-> ./sushi transaction create -w testnet-wallet-1.json --testnet
+> ./sushi wallet create -w testnet-wallet-1.json --testnet
 ```
 
 The `-w` flag is used to specify the file location of the new wallet you want to create. In this instance it's going to be created in the bin directory for convenience - but you can specify any location to generate it.
 
 The `--testnet` flag is used to indicate that we want to create this wallet for use on the testnet. If we left this off - our wallet would be created for the mainnet.
 
-So now we have a wallet we can do a couple of things with it:
+We can also choose create and always use an encrypted wallet - see the [encrypt/decrypt the wallet](#encrypt-decrypt) section for more details
+
+So now we have a wallet we can do a few things with it:
 
 * [verify it's a valid wallet](#verify-the-wallet)
 * [check the amount of coins we have in the wallet](#check-the-balance)
+* [encrypt/decrypt the wallet](#encrypt-decrypt)
 
 ### Verify the wallet
 
@@ -38,7 +41,8 @@ and we should see
 
 ```bash
 testnet-wallet-1.json is perfect!
-Network (T0): testnet
+address: TTAzZDBlN2YwNTQ2MjI2YTVmMTA1ZjU4ZGQwMTgzNzQ4NTA3YTZhYjU4NjE0YWE1
+network (T0): testnet
 ```
 
 ### Check the balance
@@ -62,6 +66,34 @@ This is checking the actual amount of coins that have been confirmed (successful
 ```
 
 The `-u` flag indicates we want to see the unconfirmed amount of coins (coins that have been mined locally for example but have not yet been processed on the testnet)
+
+### Encrypt / Decrypt a wallet
+
+We can also choose to encrypt an existing wallet, or decrypt and existing encrypted wallet. Also if we just want to always use an encrypted wallet we can create an encrypted wallet by adding the `-e` flag when creating the wallet.
+
+All of the commands that require a wallet can also accept an encrypted wallet - you just have to either give the command the `--password=` flag or set the environment variable: `WALLET_PASSWORD`
+
+#### Create an encrypted wallet
+
+```bash
+> ./sushi wallet create -w my-wallet.json -e --password=my-very-secure-password
+```
+
+#### Encrypt a wallet
+
+```bash
+> ./sushi wallet encrypt -w my-clear-text-wallet.json --password=my-very-secure-password
+```
+
+This creates an encrypted version of the wallet prefixed with `encrypted` along side the original
+
+#### Decrypt a wallet
+
+```bash
+> ./sushi wallet decrypt -w my-encrypted-wallet.json --password=my-very-secure-password
+```
+
+This creates an unencrypted version of the wallet prefixed with `unencrypted` along side the original
 
 ## Running a local private node on the testnet
 
