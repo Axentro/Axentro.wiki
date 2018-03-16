@@ -110,7 +110,7 @@ The `-n` flag is to specify the connecting node e.g. the public testnet address.
 
 When the local node starts it syncs with the connecting node (testnet) and brings down the latest blockchain.
 
-## Mining on the testnet
+## Mining on the testnet via our local private node
 
 Now it's time to do some mining.
 
@@ -135,6 +135,14 @@ Depending on when you look if you look at the confirmed coins - you might see it
 ```
 
 (notice we didn't use the `-u` here because we want to see the confirmed amounts)
+
+### Mining against the testnet
+
+If you don't want to run your own local node you can mine directly against the testnet.
+
+```bash
+> ./sushim -w testnet-wallet-1.json --testnet -n http://testnet.sushichain.io:3000 --threads 2
+```
 
 ## Sending coins
 
