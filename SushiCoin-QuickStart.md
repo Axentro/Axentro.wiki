@@ -193,7 +193,7 @@ You will see wallet2 now has 2 coins in it. After a while these balances will be
 We can see the fees here:
 
 ```bash
-> ./sushi wallet fees
+> ./sushi transaction fees
 ```
 
-Currently its 1 of a coin per send transaction
+Currently it costs 1 coin per `send` transaction
