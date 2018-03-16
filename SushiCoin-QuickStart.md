@@ -76,7 +76,7 @@ All of the commands that require a wallet can also accept an encrypted wallet - 
 #### Create an encrypted wallet
 
 ```bash
-> ./sushi wallet create -w my-wallet.json -e --password=my-very-secure-password
+> ./sushi wallet create -w my-wallet.json -e --password=my-very-secure-password --testnet
 ```
 
 #### Encrypt a wallet
