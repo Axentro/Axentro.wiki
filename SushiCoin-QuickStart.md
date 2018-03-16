@@ -168,7 +168,7 @@ the `cat` command will show you the contents of the wallet including the address
 You will need to keep your local node running and ideally the miner.
 
 ```bash
-> ./sushi send -m 2 -a VDA3NmZkZmQ5MTQyNjgwZGQ4ZDYzYjA1MjA4NjAxYjg1OWVlMWYyMmJkNTcxMWQ2 -w testnet-wallet-1.json -n http://127.0.0.1:3000 
+> ./sushi transaction send -m 2 -a VDA3NmZkZmQ5MTQyNjgwZGQ4ZDYzYjA1MjA4NjAxYjg1OWVlMWYyMmJkNTcxMWQ2 -w testnet-wallet-1.json -n http://127.0.0.1:3000 
 ```
 
 * The `-m` flag is the amount of coins to send - here we said 2 coins.
