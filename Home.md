@@ -18,7 +18,7 @@
 - [QuickStart guide!](https://github.com/SushiChain/SushiChain/wiki/SushiCoin-QuickStart)
 - [I want to do mining SushiCoin!](https://github.com/SushiChain/SushiChain/wiki/Mining-SushiCoin)
 - [I want to build my SushiCoin's node!](https://github.com/SushiChain/SushiChainwiki/Build-SushiCoin's-node)
-- [I want to build an app with SushiCoin!](https://github.com/SushiChain/SushiChain/wiki/SushiCoin's-API)
+
 
 ## Nodes
 - http://testnet.sushichain.io:3000 (**testnet**)
