@@ -16,14 +16,14 @@ The testnet can be accessed via HTTP or HTTPS on the following urls:
 
 ## Building and running the code
 
-Follow the instructions here: [How to build SushiCoin?](https://github.com/tbrand/SushiCoin/wiki/How-to-build-SushiCoin%3F)
+Follow the instructions here: [How to build SushiChain?](https://github.com/SushiChain/SushiChain/wiki/How-to-build-SushiChain%3F)
 
 ## Creating a wallet
 
 Lets create our first wallet on the testnet.
 
 ```bash
-> cd SushiCoin/bin
+> cd SushiChain/bin
 > ./sushi wallet create -w testnet-wallet-1.json --testnet
 ```
 
