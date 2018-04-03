@@ -12,7 +12,7 @@
 
 ## First of all
 - [What is SushiChain?](https://github.com/SushiChain/SushiChain/wiki/What-is-SushiChain%3F)
-- [How to build SushiChain?](https://github.com/SushiChain/SushiChain/wiki/How-to-build-SushiCoin%3F)
+- [How to build SushiChain?](https://github.com/SushiChain/SushiChain/wiki/How-to-build-SushiChain%3F)
 
 ## Next, what do you want to do with SushiChain?
 - [QuickStart guide!](https://github.com/SushiChain/SushiChain/wiki/SushiCoin-QuickStart)
