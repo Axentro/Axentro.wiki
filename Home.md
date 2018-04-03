@@ -11,10 +11,10 @@
 - Total amount: **18802480000 (+fees)**
 
 ## First of all
-- [What is SushiCoin?](https://github.com/SushiChain/SushiChain/wiki/What-is-SushiCoin%3F)
-- [How to build SushiCoin?](https://github.com/SushiChain/SushiChain/wiki/How-to-build-SushiCoin%3F)
+- [What is SushiChain?](https://github.com/SushiChain/SushiChain/wiki/What-is-SushiChain%3F)
+- [How to build SushiChain?](https://github.com/SushiChain/SushiChain/wiki/How-to-build-SushiCoin%3F)
 
-## Next, what do you want to do with SushiCoin?
+## Next, what do you want to do with SushiChain?
 - [QuickStart guide!](https://github.com/SushiChain/SushiChain/wiki/SushiCoin-QuickStart)
 - [I want to do mining SushiCoin!](https://github.com/SushiChain/SushiChain/wiki/Mining-SushiCoin)
 - [I want to build my SushiCoin's node!](https://github.com/SushiChain/SushiChainwiki/Build-SushiCoin's-node)
