@@ -16,8 +16,8 @@
 
 ## Next, what do you want to do with SushiChain?
 - [QuickStart guide!](https://github.com/SushiChain/SushiChain/wiki/SushiCoin-QuickStart)
-- [I want to do mining SushiCoin!](https://github.com/SushiChain/SushiChain/wiki/Mining-SushiCoin)
-- [I want to build my SushiCoin's node!](https://github.com/SushiChain/SushiChainwiki/Build-SushiCoin's-node)
+- [I want to do mining SushiCoin!](https://github.com/SushiChain/SushiChain/wiki/Mining-SushiChain)
+- [I want to build my SushiCoin's node!](https://github.com/SushiChain/SushiChainwiki/Build-a-SushiChain-node)
 
 
 ## Nodes
