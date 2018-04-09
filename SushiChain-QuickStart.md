@@ -159,7 +159,7 @@ Ok so now we have some coins - what can we do with them. Well we could send them
 create a second wallet:
 
 ```bash
-> ./sushi transaction create -w testnet-wallet-2.json --testnet
+> ./sushi wallet create -w testnet-wallet-2.json --testnet
 > cat testnet-wallet-2.json
 ```
 
@@ -168,9 +168,10 @@ the `cat` command will show you the contents of the wallet including the address
 You will need to keep your local node running and ideally the miner.
 
 ```bash
-> ./sushi transaction send -m 2 -a VDA3NmZkZmQ5MTQyNjgwZGQ4ZDYzYjA1MjA4NjAxYjg1OWVlMWYyMmJkNTcxMWQ2 -w testnet-wallet-1.json -n http://127.0.0.1:3000 
+> ./sushi transaction create -f 1 -m 2 -a VDA3NmZkZmQ5MTQyNjgwZGQ4ZDYzYjA1MjA4NjAxYjg1OWVlMWYyMmJkNTcxMWQ2 -w testnet-wallet-1.json -n http://127.0.0.1:3000 
 ```
 
+* The `-f` flag is the fee - every transaction has a fee - sending coins has a minimum fee of 1 coin.
 * The `-m` flag is the amount of coins to send - here we said 2 coins.
 * The `-a` flag is the address we want to send to (the address from our second wallet we created above)
 
