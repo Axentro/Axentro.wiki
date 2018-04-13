@@ -4,7 +4,7 @@ This quickstart covers the following things:
 * [The Testnet](#the-testnet)
 * [Creating a wallet](#creating-a-wallet)
 * [Running a local private node on the testnet](#running-a-local-private-node-on-the-testnet)
-* [Mining on the testnet](#mining-on-the-testnet)
+* [Mining against the testnet](#mining-against-the-testnet)
 * [Sending coins](#sending-coins)
 
 ## The Testnet
