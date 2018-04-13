@@ -154,7 +154,7 @@ In the previous part of this guide we saw how to buy a domain (for a price of 0)
 
 To see what is up for sale:
 
-```bash
+```
 > ./sushi scars sales -n http://testnet.sushichain.io:3000
 
 SCARS domains for sale!
