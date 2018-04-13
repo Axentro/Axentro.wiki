@@ -25,6 +25,7 @@ In SCARS the name is called a domain and you can map as many as you like to an a
 
 1. The name must be alphanumeric (numbers and letters only)
 2. The minimum length is 1 and the maximum length is 20
+3. It must end in `.sc`
 
 Obviously if the name is already taken you won't be able to register it. Registering names is free but as it's a transaction there is still a fee (currently 1 SHARI)
 
