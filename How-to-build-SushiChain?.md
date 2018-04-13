@@ -39,10 +39,10 @@ Now you can see 3 binaries in the `./bin` directory
 This is a command line executable that gives you the ability to interact with the SushiChain node.
 For example, create and verify wallets, send coins and view the blockchain and transactions.
 
-##### sushid - SushiCoin's node
+##### sushid - SushiChain node
 
-This is a command line executable that starts a SushiCoin's node.
-Your SushiCoin's client (`sushi`) can interact with the local node.
+This is a command line executable that starts a SushiChain node.
+Your SushiChain's client (`sushi`) can interact with the local node.
 Note that `sushid` is not a deamon, it's a process.
 
 ##### sushim - SushiChain miner
