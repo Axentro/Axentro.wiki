@@ -1,3 +1,10 @@
+This guide covers the following things:
+
+* [What is SCARS](#what-is-scars)
+* [Registering a domain](#registering-a-domain)
+* [Using the domain](#using-the-domain)
+* [Buying and selling domains](#buying-and-selling-domains)
+
 ## What is SCARS?
 
 SCARS stands for `SushiChain Address Resolution System` and it is a built in service that allows you to choose a human readable name that maps to your wallet address.
