@@ -25,6 +25,10 @@
 - http://testnet.sushichain.io:3000 (**testnet**)
 - https://testnet.sushichain.io:3443 (**testnet**)
 
+## Community
+- [Slack](https://bit.ly/2HJBu1z)
+- [Twitter](https://twitter.com/sushichainhq)
+
 ## Contributors
 - [@tbrand](https://github.com/tbrand) Taichiro Suzuki - core developer, founder
 - [@kingsleyh](https://github.com/kingsleyh) Kingsley Hendrickse - core developer, co-creator
