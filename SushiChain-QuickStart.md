@@ -25,6 +25,8 @@ Alternatively if you have docker installed you can use our quick docker image. I
 > docker run -it sushichain/sushichain /bin/bash
 ```
 
+Be aware that this docker instance is temporary so when you exit from the shell you will loose all changes. If you want to keep changes then read the documentation in the [README for SushiDocker](https://github.com/SushiChain/SushiDocker)
+
 ## Creating a wallet
 
 Lets create our first wallet on the testnet.
