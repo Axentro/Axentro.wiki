@@ -18,6 +18,13 @@ The testnet can be accessed via HTTP or HTTPS on the following urls:
 
 Follow the instructions here: [How to build SushiChain?](https://github.com/SushiChain/SushiChain/wiki/How-to-build-SushiChain%3F)
 
+Alternatively if you have docker installed you can use our quick docker image. If you are using the Windows operating system you will have to use this docker image also.
+
+```bash
+> docker pull sushichain/sushichain
+> docker run -it sushichain/sushichain /bin/bash
+```
+
 ## Creating a wallet
 
 Lets create our first wallet on the testnet.
