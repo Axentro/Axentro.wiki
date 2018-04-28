@@ -17,6 +17,7 @@
 ## Next, what do you want to do with SushiChain?
 - [QuickStart guide!](https://github.com/SushiChain/SushiChain/wiki/SushiChain-QuickStart)
 - [SCARS guide!](https://github.com/SushiChain/SushiChain/wiki/SCARS-SushiChain-Address-Resolution-System)
+- [Config guide!](https://github.com/SushiChain/SushiChain/wiki/Command-Line-Config)
 - [I want to do mining on SushiChain!](https://github.com/SushiChain/SushiChain/wiki/Mining-SushiChain)
 - [I want to build a SushiChain node!](https://github.com/SushiChain/SushiChain/wiki/Build-a-SushiChain-node)
 
