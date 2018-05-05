@@ -22,19 +22,20 @@
 - [I want to build a SushiChain node!](https://github.com/SushiChain/SushiChain/wiki/Build-a-SushiChain-node)
 
 
-## Nodes
+## Public nodes
 - http://testnet.sushichain.io:3000 (**testnet**)
 - https://testnet.sushichain.io:3443 (**testnet**)
 
-## Community
+## Communities
 - [Slack](https://bit.ly/2HJBu1z)
+- [Discord](https://discord.gg/qBqfJPv)
+- [Gitter](https://gitter.im/SushiChain/Lobby)
+- [Telegram](https://t.me/joinchat/Inebcg83C4ccxydPkzTdSw)
 - [Twitter](https://twitter.com/sushichainhq)
 
 ## Contributors
 - [@tbrand](https://github.com/tbrand) Taichiro Suzuki - core developer, founder
 - [@kingsleyh](https://github.com/kingsleyh) Kingsley Hendrickse - core developer, co-creator
-- [@watzon](https://github.com/watzon)
-
 
 ## Licenses
 - Icons made by [Freepik](http://www.freepik.com) from [www.flaticon.com](https://www.flaticon.com/) is licensed by [CC 3.0 BY](http://creativecommons.org/licenses/by/3.0/)
