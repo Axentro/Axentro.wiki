@@ -5,4 +5,4 @@ Join our community!
 - [Telegram](https://t.me/joinchat/Inebcg83C4ccxydPkzTdSw)
 
 Follow us on Twitter
-[https://twitter.com/sushichainhq]
+[@sushichainhq](https://twitter.com/sushichainhq)
