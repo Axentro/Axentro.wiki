@@ -1,2 +1,8 @@
-If you have a question
-- [Joining our Slack](https://goo.gl/MnBKcy)
+Join our community!
+- [Slack](https://goo.gl/MnBKcy)
+- [Discord](https://discord.gg/qBqfJPv)
+- [Gitter](https://gitter.im/SushiChain/Lobby)
+- [Telegram](https://t.me/joinchat/Inebcg83C4ccxydPkzTdSw)
+
+Follow us on Twitter
+[https://twitter.com/sushichainhq]
