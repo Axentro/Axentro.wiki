@@ -24,21 +24,33 @@ we think you will agree that is much easier to work with.
 
 ## Usage
 
-There are 3 things you can do with config:
+There are 7 things you can do with config:
 
 ```
 available sub actions
  - save                 | save the specified options as default for sushi, sushid and sushim
  - show                 | show current default configuration
- - clean                | clean the default configuration
+ - remove               | remove the default configuration
+ - use                  | use the specified configuration
+ - list                 | list the available configurations
+ - enable               | enable configurations
+ - disable              | disable configurations
+```
+
+In addition to those usages you can also override config completely - which is very hand if you have saved config for different things e.g
+
+```bash
+> sushid --config=myserver1
+> sushim -c myminer1
+> sushi wallet amount -c wallet1
 ```
 
 ### Save
 
-Save stores the specified config to the location: `~/.sushi/config`. You just have to supply the config you would like to save:
+Save stores the specified config to the location: `~/.sushi/config`. You just have to supply the config you would like to save and a config name to save it under (the default name is config which is used if no name is supplied):
 
 ```bash
-> sushi config save -n http://testnet.sushichain.io:3000 --testnet
+> sushi config save -n http://testnet.sushichain.io:3000 --testnet --config=myconfig
 ```
 
 ### Show
@@ -49,16 +61,51 @@ You can view the list of stored config using the show command:
 > sushi config show
 ```
 ```
-show current configuration at /Users/kings/.sushi/config
-{"connect_node" => "http://testnet.sushichain.io:3000", "wallet_path" => "/Users/kings/dev/projects/SushiChain/wallets/w1.json", "is_testnet" => true, "is_private" => false, "bind_host" => "0.0.0.0", "bind_port" => 3000_i64, "threads" => 1_i64, "encrypted" => false, "wallet_password" => "woop"}
+current configuration is for: 's1t' in file /Users/kings/.sushi/config
+configuration is Enabled
+--------------------
+connect_node:	http://testnet.sushichain.io:3000
+wallet_path:	/Users/kings/sc-wallets/w1.json
+is_testnet:	true
+is_private:	true
+bind_host:	0.0.0.0
+bind_port:	3000
+processes:	1
+encrypted:	false
 ```
 
-### Clean
+### Remove
 
-If you want to remove the configuration this will delete the config file.
+If you want to remove a specific configuration or all configurations (this will delete the config file)
 
 ```bash
-> sushi config clean
+> sushi config remove --config=myconfig
+> sushi config remove
+```
+
+### Use
+
+If you want to switch to using a different default config:
+
+```bash
+> sushi config use --config=myconfig
+```
+
+### List
+
+To see a list of all the saved configs
+
+```bash
+> sushi config list
+```
+
+### Enable / Disable
+
+If you want to completely disable configurations so they don't apply or turn them back on again:
+
+```
+> sushi config disable
+> sushi config enable
 ```
 
 ## Supported config
