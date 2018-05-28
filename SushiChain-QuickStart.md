@@ -70,19 +70,19 @@ network (T0): testnet
 
 Here we are checking the balance against the testnet - but in the next section we will start up a private local node and use that.
 
-There are 2 ways to check the balance. 
+When you check the balance it shows the amount after 1 confirmation. You can choose to supply more confirmations. Each confirmation means that there was 1 block added to the blockchain above the one your last transaction was in. Obviously the more blocks the more confidence you have that the block your transaction is in and the chain your are looking at as a whole is good.
 
 ```bash
 > ./sushi wallet amount -w testnet-wallet-1.json -n http://testnet.sushichain.io:3000 
 ```
 
-This is checking the actual amount of coins that have been confirmed (successfully processed on the testnet)
+This is checking the actual amount of coins that have been confirmed (successfully processed on the testnet) - It defaults to showing after 1 confirmation.
 
 ```bash
-> ./sushi wallet amount -u -w testnet-wallet-1.json -n http://testnet.sushichain.io:3000
+> ./sushi wallet amount --confirmation=6 -w testnet-wallet-1.json -n http://testnet.sushichain.io:3000
 ```
 
-The `-u` flag indicates we want to see the unconfirmed amount of coins (coins that have been mined locally for example but have not yet been processed on the testnet)
+The `--confirmation=` flag indicates we want to see the confirmed amount of coins after 6 confirmations (or blocks) have been added on top of the block our last transaction is in
 
 ### Encrypt / Decrypt a wallet
 
@@ -132,33 +132,31 @@ When the local node starts it syncs with the connecting node (testnet) and bring
 Now it's time to do some mining.
 
 ```bash
-> ./sushim -w testnet-wallet-1.json --testnet -n http://127.0.0.1:3000 --threads 2
+> ./sushim -w testnet-wallet-1.json --testnet -n http://127.0.0.1:3000 --process=2
 ```
 
-This is going to startup a miner that connects to our local node with 2 threads. We supply the wallet we want our rewards to go to with the `-w` flag. The `-n` flag is how we specify our connecting node - which is our locally running node.
+This is going to startup a miner that connects to our local node with 2 processes. We supply the wallet we want our rewards to go to with the `-w` flag. The `-n` flag is how we specify our connecting node - which is our locally running node.
 
 Leave the miner running for about 10-15 minutes and then lets have a look in our wallet.
-
-```bash
-> ./sushi wallet amount -u -w testnet-wallet-1.json -n http://127.0.0.1:3000
-```
-
-If we look at the unconfirmed coins you will see you will have something like 10000.00. (`-u` is to see unconfirmed amounts)
-
-Depending on when you look if you look at the confirmed coins - you might see it still says 0.0 - but after mining for a while the transactions will be processed and the blocks added to the testnet and then you will see the balance start to increase on the confirmed amounts.
 
 ```bash
 > ./sushi wallet amount -w testnet-wallet-1.json -n http://127.0.0.1:3000
 ```
 
-(notice we didn't use the `-u` here because we want to see the confirmed amounts)
+If we look at the amount of coins you will see you will have something like 0.7 
+
+Depending on when you look - you might see it still says 0.0 - but after mining for a while the transactions will be processed and the blocks added to the testnet and then you will see the balance start to increase on the amounts.
+
+```bash
+> ./sushi wallet amount -w testnet-wallet-1.json -n http://127.0.0.1:3000
+```
 
 ### Mining against the testnet
 
 If you don't want to run your own local node you can mine directly against the testnet.
 
 ```bash
-> ./sushim -w testnet-wallet-1.json --testnet -n http://testnet.sushichain.io:3000 --threads 2
+> ./sushim -w testnet-wallet-1.json --testnet -n http://testnet.sushichain.io:3000 --process=2
 ```
 
 ## Sending coins
@@ -177,28 +175,28 @@ the `cat` command will show you the contents of the wallet including the address
 You will need to keep your local node running and ideally the miner.
 
 ```bash
-> ./sushi transaction create -f 1 -m 2 -a VDA3NmZkZmQ5MTQyNjgwZGQ4ZDYzYjA1MjA4NjAxYjg1OWVlMWYyMmJkNTcxMWQ2 -w testnet-wallet-1.json -n http://127.0.0.1:3000 
+> ./sushi transaction create -f 0.0001 -m 2 -a VDA3NmZkZmQ5MTQyNjgwZGQ4ZDYzYjA1MjA4NjAxYjg1OWVlMWYyMmJkNTcxMWQ2 -w testnet-wallet-1.json -n http://127.0.0.1:3000 
 ```
 
-* The `-f` flag is the fee - every transaction has a fee - sending coins has a minimum fee of 1 coin.
+* The `-f` flag is the fee - every transaction has a fee - sending coins has a minimum fee of 0.0001 coin.
 * The `-m` flag is the amount of coins to send - here we said 2 coins.
 * The `-a` flag is the address we want to send to (the address from our second wallet we created above)
 
-Now when you check the first wallet's unconfirmed amount you will see it is 2 coins + plus a fee less than it was before. Everytime you send some coins the sender gets charged a small fee.
+Now when you check the first wallet's amount you will see it is 2 coins + plus a fee less than it was before. Everytime you send some coins the sender gets charged a small fee.
 
-Have a look at the unconfirmed coins for wallet1:
-
-```bash
-> ./sushi wallet amount -u -w testnet-wallet-1.json -n http://127.0.0.1:3000
-```
-
-Now have a look at the unconfirmed coins for wallet2:
+Have a look at the coins for wallet1:
 
 ```bash
-> ./sushi wallet amount -u -w testnet-wallet-2.json -n http://127.0.0.1:3000
+> ./sushi wallet amount -w testnet-wallet-1.json -n http://127.0.0.1:3000
 ```
 
-You will see wallet2 now has 2 coins in it. After a while these balances will be updated on the testnet and you can check them again without the `-u` to see they have been confirmed.
+Now have a look at the coins for wallet2:
+
+```bash
+> ./sushi wallet amount -w testnet-wallet-2.json -n http://127.0.0.1:3000
+```
+
+You will see wallet2 now has 2 coins in it. After a while these balances will be updated on the testnet and you can check them again.
 
 We can see the fees here:
 
@@ -206,4 +204,4 @@ We can see the fees here:
 > ./sushi transaction fees
 ```
 
-Currently it costs 1 coin per `send` transaction
+Currently it costs 0.0001 coin per `send` transaction
