@@ -60,13 +60,13 @@ Since registering a domain is free you can easily do this from the `sushi` comma
 As you can see the fee for buying a domain is `100` so with a new wallet we will need to do a bit of mining to generate some coins we can use. So lets fire up a miner against the testnet:
 
 ```bash
-> ./sushim -w fullmetal-testnet.json --testnet -n http://testnet.sushichain.io:3000 --threads 2
+> ./sushim -w fullmetal-testnet.json --testnet -n http://testnet.sushichain.io:3000 --process=2
 ```
 
 Keep checking your wallet and when you have some unconfirmed amounts in your wallet then you are ready to keep going (it could take about 30 mins):
 
 ```bash
-> ./sushi wallet amount -w fullmetal-testnet.json -n http://testnet.sushichain.io:3000 -u
+> ./sushi wallet amount -w fullmetal-testnet.json -n http://testnet.sushichain.io:3000
 ```
 
 * Now lets create a domain for the wallet (the fee is 100) - and just set the price to 0
