@@ -9,7 +9,7 @@ This config guide covers the following:
 Config can be used with all the binaries and provides a shortcut when using the command line. Consider this example:
 
 ```bash
-> sushi tx create -m 100 -f 1 -w wallets/w1.json -n http://testnet.sushichain.io:3000 -a some-address --testnet --password=password
+> sushi tx create -m 5 -f 0.0001 -w wallets/w1.json -n http://testnet.sushichain.io:3000 -a some-address --testnet --password=password
 ```
 
 For every command you have to specify several command line options. Config can save these so you don't have to pass them everytime and instead if not passed they are retrieved from the config store. If any of the options are provided on the command line then they override any previously stored config options.
@@ -17,7 +17,7 @@ For every command you have to specify several command line options. Config can s
 This provides a very easy to use and flexible configuration solution. The above command could be shortened using config to this:
 
 ```bash
-> sushi tx create -m 100 -f 1 -a some-address
+> sushi tx create -m 5 -f 0.0001 -a some-address
 ```
 
 we think you will agree that is much easier to work with.
@@ -117,7 +117,7 @@ The following config can be saved:
 | Connecting node | -n            | all    |
 | Wallet path     | -w            | all    |
 | Wallet password | --password=   | all    |
-| Is testnet      | --testnet     | all.   |
+| Is testnet      | --testnet     | all    |
 | Is private      | --private     | sushid |
 | Bind host       | -h            | sushid |
 | Bind port       | -p            | sushid |
