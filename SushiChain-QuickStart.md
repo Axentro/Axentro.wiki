@@ -9,6 +9,8 @@ This quickstart covers the following things:
 
 ## The Testnet
 
+# Currently the testnet is down as we our AWS free tier has now expired.
+
 The testnet can be accessed via HTTP or HTTPS on the following urls:
 
 * http://testnet.sushichain.io:3000
