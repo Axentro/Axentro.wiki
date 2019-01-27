@@ -23,6 +23,9 @@
 
 
 ## Public nodes
+
+# Currently the testnet is down as our AWS free tier subscription has now expired
+
 - http://testnet.sushichain.io:3000 (**testnet**)
 - https://testnet.sushichain.io:3443 (**testnet**)
 
