@@ -4,11 +4,6 @@
 
 <p align="center">🍣 <i>An awesome developable blockchain implementation.</i> 🍣</p>
 
-## Specs
-- Consensus **PoW**
-- Algorithm **Scrypt-N**
-- Ticker: **SUSHI**
-- Total amount: **18802480000 (+fees)**
 
 ## First of all
 - [What is SushiChain?](https://github.com/SushiChain/SushiChain/wiki/What-is-SushiChain%3F)
@@ -24,17 +19,7 @@
 
 ## Public nodes
 
-# Currently the testnet is down as our AWS free tier subscription has now expired
-
 - http://testnet.sushichain.io:3000 (**testnet**)
-- https://testnet.sushichain.io:3443 (**testnet**)
-
-## Communities
-- [Slack](https://bit.ly/2HJBu1z)
-- [Discord](https://discord.gg/qBqfJPv)
-- [Gitter](https://gitter.im/SushiChain/Lobby)
-- [Telegram](https://t.me/joinchat/Inebcg83C4ccxydPkzTdSw)
-- [Twitter](https://twitter.com/sushichainhq)
 
 ## Contributors
 - [@tbrand](https://github.com/tbrand) Taichiro Suzuki - core developer, founder
