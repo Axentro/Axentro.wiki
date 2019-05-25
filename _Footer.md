@@ -4,9 +4,4 @@
 - [I want to build a SushiChain node!](https://github.com/tbrand/SushiCoin/wiki/Build-a-SushiChain-node)
 
 ### If you have any questions
-- You can join our communities below and give us your questions!
-  - [Slack](https://goo.gl/MnBKcy)
-  - [Discord](https://discord.gg/qBqfJPv)
-  - [Gitter](https://gitter.im/SushiChain/Lobby)
-  - [Telegram](https://t.me/joinchat/Inebcg83C4ccxydPkzTdSw)
-- Or feel free to send me the question on Twitter. [@sushichainhq](https://twitter.com/sushichainhq)
+- send me the question on Twitter. [@sushichainhq](https://twitter.com/sushichainhq)
